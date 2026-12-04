@@ -1,6 +1,5 @@
 const settings = {
-  appName:`MyApp`,
-     port: 3000,
+    appName: "MyApp",
+    port: 8080,
     theme: "light"
 };
-  
