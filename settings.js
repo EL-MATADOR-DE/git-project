@@ -1,5 +1,5 @@
 const settings = {
     appName: "MyApp",
-    port: 5000,
+    port: 8080,
     theme: "dark"
 };
