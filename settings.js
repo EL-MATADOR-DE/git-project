@@ -1,5 +1,5 @@
 const settings = {
-    appName: "MyApp",
+    appName: "RemoteApp",
     port: 8080,
     theme: "dark"
 };
